@@ -1557,3 +1557,9 @@ Times are shown in America/New_York and UTC. Authors are Mert and Carter only.
 - **Done.** Recorded the local synthetic map, selected stations 223 and 222 and linked the 15-second MP4 from the README.
 - **Completed.** Verified the map attribution, sample label, minute and hour scopes, 900 decoded frames and 15-second duration.
 - **Still open.** Video review. This demonstration provides no new live camera or physical validation evidence.
+
+## 25 December 2026, 23:41 America/New_York / 26 December 2026, 04:41 UTC — Mert
+
+- **Done.** Embedded the 15-second synthetic map video on the repository page.
+- **Completed.** Checked the MP4 against the reviewed file and confirmed GitHub renders a video player. No changes to data, contracts or camera access.
+- **Still open.** Independent field validation remains outside this presentation change.
