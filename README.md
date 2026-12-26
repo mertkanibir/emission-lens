@@ -18,6 +18,8 @@
 
 <p align="center">Built for <strong>NYCAIRR × HackBU 2026</strong> · <a href="https://devpost.com/software/emission-lens">Devpost</a></p>
 
+<p align="center"><a href="docs/media/demo-15s.mp4"><strong>Explore the synthetic emissions map (15 s, MP4)</strong></a><br><em>Synthetic data only. The values are estimated tailpipe emissions, not measured air quality.</em></p>
+
 ## Project preview
 
 <p align="center">
@@ -135,3 +137,5 @@ Covered project code is **AGPL-3.0-only**: see [LICENSE](./LICENSE), [NOTICE](./
 **Documentation update: 8 November 2026, 10:32 America/New_York / 8 November 2026, 15:32 UTC: Mert:** Reorganized the project entry points, reconciled dated status summaries and added Carter's two annotated camera-222 references. Earlier README checkpoints are preserved in the linked archive. No contract, camera approval or runtime configuration changed.
 
 **Presentation update: 9 November 2026, 19:47 America/New_York / 10 November 2026, 00:47 UTC, Mert:** Added verified stack badges and static Devpost gallery previews. Screenshot captions distinguish dated camera output, synthetic examples, and scoped estimated emissions. Existing scientific limits, camera eligibility, contracts, runtime settings, and attribution boundaries remain unchanged.
+
+**Presentation update, 25 December 2026, 21:29 America/New_York / 26 December 2026, 02:29 UTC — Mert.** Added a 15-second synthetic map walkthrough. No changes to camera eligibility, measurements or contracts.
